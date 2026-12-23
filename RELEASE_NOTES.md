@@ -1,8 +1,8 @@
 **Keys Forge Community Edition is free to download and use.**
 
-Keys Forge 0.1.7: Full hosted stem-bleed context, unclipped grand staff & harmony sync.
+Keys Forge 0.1.8: FL Studio VST3 & Apple Silicon Logic Pro Audio Unit piano transcription stability.
 
-- Wired full Session Craft host mix and sibling-stem context directly into offline piano and chord voicing transcription for cleaner separation and bleed rejection.
-- Added top breathing margin to the grand staff so bar-1 treble clefs never clip during playback, and unified MIDI/MusicXML export harmony analysis and licensing.
+- Hardened 88-key piano and grand staff VST3 host pointer alignment for FL Studio, added scoped hardware FTZ/DAZ real-time denormal guards for chord voicing and piano roll playback, and eliminated steady-state Win32 UI frame allocations.
+- Fixed Apple Silicon Logic Pro out-of-process Audio Unit default window sizing, real-time audio lock initialization, and unfocused floating-window drags across offline velocity editing and MIDI/MusicXML/PDF export.
 
 For features and platform downloads, see the official [Keys Forge product page](https://hannes-software.com/keys-forge/).
