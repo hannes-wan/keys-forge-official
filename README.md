@@ -13,6 +13,14 @@ Play back a recording on 88 keys and follow both hands on the grand staff. See t
 
 [Download Community Edition](https://hannes-software.com/keys-forge/download/) · [Watch demo](https://hannes-software.com/watch/keys-forge/) · [Product guide](https://hannes-software.com/keys-forge/) · [Help](https://hannes-software.com/keys-forge/help/) · [Report a bug](https://github.com/hannes-wan/keys-forge-official/issues/new?template=bug_report.yml)
 
+<!-- HANNES_STUDIO_HERO_START -->
+### Piano transcription for both hands
+
+[![Follow the recording on two staves](https://images.hannes-software.com/assets/keys-forge/screenshots/hero-workspace-c76c56fef1.webp)](https://hannes-software.com/watch/keys-forge/?utm_source=github&utm_medium=readme&utm_campaign=keys-forge-hero)
+
+[Watch the walkthrough](https://hannes-software.com/watch/keys-forge/?utm_source=github&utm_medium=readme&utm_campaign=keys-forge-hero)
+<!-- HANNES_STUDIO_HERO_END -->
+
 ## Download Keys Forge 0.1.8
 
 | Platform | Package | Use it when |
