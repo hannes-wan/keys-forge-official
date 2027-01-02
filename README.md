@@ -7,27 +7,19 @@
 
 Offline piano transcription and audio to sheet music converter for Windows, macOS & Linux. Turn songs into two-hand grand staff & chords free in Community Edition.
 
-Play back a recording on 88 keys and follow both hands on the grand staff. See the chords for free. Edit and export PDF, MIDI or MusicXML with Pro.
+Compare your piano recording with the score playback for free. Check the bass note under each chord. With Pro, edit notes and export PDF, MIDI or MusicXML.
 
 **Keys Forge Community Edition is free to download and use.** Permanent free edition for evaluating offline keyboard separation, polyphonic transcription, chord detection, grand-staff viewing, 88-key playback, and .kforge project saving.
 
 [Download Community Edition](https://hannes-software.com/keys-forge/download/) · [Watch demo](https://hannes-software.com/watch/keys-forge/) · [Product guide](https://hannes-software.com/keys-forge/) · [Help](https://hannes-software.com/keys-forge/help/) · [Report a bug](https://github.com/hannes-wan/keys-forge-official/issues/new?template=bug_report.yml)
 
-<!-- HANNES_STUDIO_HERO_START -->
-### Piano transcription for both hands
-
-[![Follow the recording on two staves](https://images.hannes-software.com/assets/keys-forge/screenshots/hero-workspace-c76c56fef1.webp)](https://hannes-software.com/watch/keys-forge/?utm_source=github&utm_medium=readme&utm_campaign=keys-forge-hero)
-
-[Watch the walkthrough](https://hannes-software.com/watch/keys-forge/?utm_source=github&utm_medium=readme&utm_campaign=keys-forge-hero)
-<!-- HANNES_STUDIO_HERO_END -->
-
-## Download Keys Forge 0.1.8
+## Download Keys Forge 0.1.10
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [keys-forge-0.1.8-linux-x64.AppImage](https://github.com/hannes-wan/keys-forge-official/releases/download/v0.1.8/keys-forge-0.1.8-linux-x64.AppImage) | Portable Linux desktop package |
-| macOS universal | [keys-forge-0.1.8-macos-universal.dmg](https://github.com/hannes-wan/keys-forge-official/releases/download/v0.1.8/keys-forge-0.1.8-macos-universal.dmg) | macOS disk image |
-| Windows x64 | [keys-forge-0.1.8-windows-x64-setup.exe](https://github.com/hannes-wan/keys-forge-official/releases/download/v0.1.8/keys-forge-0.1.8-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [keys-forge-0.1.10-linux-x64.AppImage](https://github.com/hannes-wan/keys-forge-official/releases/download/v0.1.10/keys-forge-0.1.10-linux-x64.AppImage) | Portable Linux desktop package |
+| macOS universal | [keys-forge-0.1.10-macos-universal.dmg](https://github.com/hannes-wan/keys-forge-official/releases/download/v0.1.10/keys-forge-0.1.10-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [keys-forge-0.1.10-windows-x64-setup.exe](https://github.com/hannes-wan/keys-forge-official/releases/download/v0.1.10/keys-forge-0.1.10-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/keys-forge/download/).
 
@@ -48,31 +40,31 @@ Built for pianists, teachers, and arrangers tired of per-minute cloud transcript
 
 Open a piano recording and follow the left and right hands on a grand staff. The keyboard lights up as the music plays.
 
-### Local keyboard separation & polyphonic transcription
+### Find the piano inside a band recording
 
-Import WAV, MP3, FLAC, OGG, M4A, or AAC from a full band mix or solo keyboard recording, or open keyboard MIDI (.mid, .midi) directly. Separate piano locally when needed and review detected notes and harmony with visible confidence.
+Open the whole song to separate the keyboard on your computer. Have the solo take? Open it directly and skip separation.
 
-### Engraved grand staff & synced chord symbols
+### Check both hands against the chords
 
-Inspect treble and bass staves with synchronized chord symbols, configurable hand-split point (C4 default), key and tempo readout, and clean multi-system layout across Concert Ebony dark and Ivory light studio themes.
+Follow the chord symbols alongside the grand staff. Adjust the split between the hands if needed. It starts at middle C (C4).
 
-### Live 88-key monitor & velocity-colored Piano Roll
+### Keep a left-hand run on one staff
 
-Follow left-hand turquoise and right-hand champagne gold playback across all 88 keys, click any key to audition, and refine notes in the Piano Roll with Select and Draw tools, 1/4–1/32 snap grids, marquee selection, shift-add, middle-drag pan, velocity stems, and quantization.
+Follow the lit keys as the line climbs past middle C. In Pro you can move the last few notes to the lower staff without changing how they sound.
 
-### 5-strip practice mixer & publication exports
+### Take the piano part yourself
 
-Balance Original, Backing, Synth, Click, and Master buses with one-click Original, No Keys, +Score, Piano, and Score modes, A/B loops, playback speed control, studio piano/electric/pad sounds with recital-hall reverb, and export vector PDF, MusicXML with harmony, two-staff MIDI, and .kforge bundles.
+After separation, loop two bars and play along with No Keys. Switch to +Score to hear where the written left hand lands against the drums.
 
 ### Transcribe solo piano or a full song
 
 - For a solo take, import the recording directly. For a band mix, separate the keyboard part first.
 - Listen to the isolated part and compare it with the original at the same point in the song.
 
-### Check a chord against the recording
+### Was that chord played twice?
 
-- Follow the chord symbols above the score. Watch the 88-key display to see which notes sound together.
-- In Pro, open the piano roll to change a note’s pitch, start time or duration.
+- Listen for a fresh attack on the top note as the bass changes. Switch to Score and tap each time you hear it played.
+- Press R to visit uncertain notes. If a note sounds right, press Shift+R to confirm it. The free edition saves those decisions with your project.
 
 ### Print a score or move to a DAW
 
@@ -89,35 +81,35 @@ Optional licensed workflows are available for people who need the expanded featu
 
 ## See the real desktop workflow
 
-### Concert Ebony & Champagne Gold flagship workstation
+### Follow the recording on two staves
 
-![Concert Ebony & Champagne Gold flagship workstation — Keys Forge](https://images.hannes-software.com/assets/keys-forge/screenshots/hero-workspace-49aae381f6.webp)
+![Follow the recording on two staves — Keys Forge](https://images.hannes-software.com/assets/keys-forge/screenshots/hero-workspace-203a5f1ba0.webp)
 
-Full offline piano transcription workspace uniting the recording waveform, chord lane, engraved grand staff, live 88-key hand-split monitor, Piano Roll, and 5-strip practice mixer.
+Use the playhead to find the same chord in the waveform, on the keyboard and in the score.
 
-### Expanded velocity-colored Piano Roll editing
+### Check the start of a chord
 
-![Expanded velocity-colored Piano Roll editing — Keys Forge](https://images.hannes-software.com/assets/keys-forge/screenshots/piano-roll-editing-4efcc2f808.webp)
+![Check the start of a chord — Keys Forge](https://images.hannes-software.com/assets/keys-forge/screenshots/piano-roll-editing-c3c3360ba6.webp)
 
-Select and Draw note editing with 1/4–1/32 snap grids, marquee selection, velocity stems, and synchronized grand-staff notation.
+In the piano roll, compare the left edges of the notes. A short offset can be the pianist rolling the chord.
 
-### 5-strip stem practice mixer & quick listen modes
+### Play with the backing track
 
-![5-strip stem practice mixer & quick listen modes — Keys Forge](https://images.hannes-software.com/assets/keys-forge/screenshots/stem-practice-mixer-2ab1084194.webp)
+![Play with the backing track — Keys Forge](https://images.hannes-software.com/assets/keys-forge/screenshots/stem-practice-mixer-d8b25f3d94.webp)
 
-Balance Original, Backing, Synth, Click, and Master channels with one-click Original, No Keys, +Score, Piano, and Score modes plus live chord tracking.
+After separation, listen to the keyboard part by itself or leave it out and play along with the band.
 
-### Enlarged grand-staff sheet music with chord symbols
+### Read the bass under a chord
 
-![Enlarged grand-staff sheet music with chord symbols — Keys Forge](https://images.hannes-software.com/assets/keys-forge/screenshots/grand-staff-notation-6e56cc6269.webp)
+![Read the bass under a chord — Keys Forge](https://images.hannes-software.com/assets/keys-forge/screenshots/grand-staff-notation-0262ec2479.webp)
 
-Engraved treble and bass grand-staff notation with synchronized chord symbols, hand-split clarity, and multi-system score layout.
+Use the chord symbol above the bar and the lowest written note to work out the inversion.
 
-### Ivory & Antique Brass light studio theme
+### Read the same score on a light background
 
-![Ivory & Antique Brass light studio theme — Keys Forge](https://images.hannes-software.com/assets/keys-forge/screenshots/light-studio-ivory-ba157f7e77.webp)
+![Read the same score on a light background — Keys Forge](https://images.hannes-software.com/assets/keys-forge/screenshots/light-studio-ivory-0cf7c5970e.webp)
 
-High-contrast Ivory and Antique Brass light studio palette designed for daylight sight-reading and print-ready score inspection.
+Switch the display in settings. The pitches and rhythms stay the same.
 
 ## Local-first by design
 
@@ -125,11 +117,11 @@ Keys Forge is a desktop workflow. Your working files stay on the machine unless 
 
 ## Documentation
 
-- [Piano to sheet music from a solo take or a full song](https://hannes-software.com/keys-forge/help/compare-offline-piano-transcription-workflows/)
-- [Edit Grand-Staff Notation, Chord Symbols, and the Velocity-Colored Piano Roll](https://hannes-software.com/keys-forge/help/edit-grand-staff-chords-and-piano-roll/)
-- [Export Vector PDF, MusicXML with Harmony, Two-Staff MIDI, and .kforge Projects](https://hannes-software.com/keys-forge/help/export-pdf-musicxml-midi-and-kforge/)
-- [Master the 5-Strip Practice Mixer, Studio Sounds, and A/B Loops](https://hannes-software.com/keys-forge/help/practice-mixer-sounds-and-ab-loops/)
-- [Check piano transcriptions against your recording](https://hannes-software.com/keys-forge/help/quickstart-piano-transcription/)
+- [Did the pianist play that chord twice?](https://hannes-software.com/keys-forge/help/compare-offline-piano-transcription-workflows/)
+- [Keep a left-hand run on the lower staff](https://hannes-software.com/keys-forge/help/edit-grand-staff-chords-and-piano-roll/)
+- [Choose a file for the next rehearsal](https://hannes-software.com/keys-forge/help/export-pdf-musicxml-midi-and-kforge/)
+- [Play the tricky bar with the band](https://hannes-software.com/keys-forge/help/practice-mixer-sounds-and-ab-loops/)
+- [Turn a piano recording into a two-hand score](https://hannes-software.com/keys-forge/help/quickstart-piano-transcription/)
 
 ## Frequently asked questions
 
@@ -152,7 +144,7 @@ Follow the two hand colors on the 88-key display as the score plays. The split s
 <details>
 <summary><strong>How do I mute the piano and play with the band?</strong></summary>
 
-Choose No Keys in the mixer. Use Piano to hear the original part, Score to check the transcription, or +Score to hear it with the backing track. Set a loop on the waveform to slow down a difficult passage.
+Open the full song and let Keys Forge separate the keyboard. Choose No Keys to play with the band, then +Score to hear the written part over the same backing. A solo recording has no backing track. Compare Original and Score instead.
 
 </details>
 
@@ -160,6 +152,20 @@ Choose No Keys in the mixer. Use Piano to hear the original part, Score to check
 <summary><strong>Can I switch between light and dark mode?</strong></summary>
 
 Yes. Choose Light or Dark in the app settings.
+
+</details>
+
+<details>
+<summary><strong>Should my student strike the top note again when only the bass changes?</strong></summary>
+
+After separation, select Piano and count the hammer strikes without looking at the score. Tap along to Score next. If you tap twice but hear just one strike in the recording, flag that bar for review.
+
+</details>
+
+<details>
+<summary><strong>Can I tell whether the pianist sustained a note with a finger or the pedal?</strong></summary>
+
+Either can leave the note ringing in Piano. Try both ways into the next chord. To check exactly when the player lifted the pedal, look for pedal data in their original MIDI recording, if available.
 
 </details>
 
